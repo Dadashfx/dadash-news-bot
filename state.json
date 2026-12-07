@@ -157,7 +157,7 @@
     "country": "USD",
     "date": "2026-12-07T15:00:00-05:00",
     "impact": "Low",
-    "forecast": "13.3B",
+    "forecast": "12.6B",
     "previous": "27.8B"
    },
    {
@@ -181,7 +181,7 @@
     "country": "JPY",
     "date": "2026-12-07T18:30:00-05:00",
     "impact": "Low",
-    "forecast": "-2.2%",
+    "forecast": "-2.1%",
     "previous": "-6.8%"
    },
    {
@@ -237,7 +237,7 @@
     "country": "CNY",
     "date": "2026-12-07T22:03:00-05:00",
     "impact": "Low",
-    "forecast": "745B",
+    "forecast": "810B",
     "previous": "713B"
    },
    {
@@ -245,7 +245,7 @@
     "country": "CNY",
     "date": "2026-12-07T22:04:00-05:00",
     "impact": "Low",
-    "forecast": "118.5B",
+    "forecast": "120.4B",
     "previous": "105.3B"
    },
    {
@@ -285,7 +285,7 @@
     "country": "JPY",
     "date": "2026-12-08T00:00:00-05:00",
     "impact": "Low",
-    "forecast": "45.8",
+    "forecast": "45.7",
     "previous": "46.1"
    },
    {
@@ -309,7 +309,7 @@
     "country": "EUR",
     "date": "2026-12-08T02:45:00-05:00",
     "impact": "Low",
-    "forecast": "-6.9B",
+    "forecast": "-6.4B",
     "previous": "-7.3B"
    },
    {
@@ -325,7 +325,7 @@
     "country": "USD",
     "date": "2026-12-08T06:00:00-05:00",
     "impact": "Low",
-    "forecast": "97.9",
+    "forecast": "98.0",
     "previous": "97.8"
    },
    {
@@ -357,7 +357,7 @@
     "country": "USD",
     "date": "2026-12-08T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "4.4%",
+    "forecast": "4.5%",
     "previous": "3.6%"
    },
    {
@@ -373,7 +373,7 @@
     "country": "USD",
     "date": "2026-12-08T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "-119.4B",
+    "forecast": "-119.3B",
     "previous": "-105.0B"
    },
    {
@@ -473,6 +473,14 @@
     "previous": ""
    },
    {
+    "title": "MPC Member Breeden Speaks",
+    "country": "GBP",
+    "date": "2026-12-09T05:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": ""
+   },
+   {
     "title": "BOC Rate Statement",
     "country": "CAD",
     "date": "2026-12-09T09:45:00-05:00",
@@ -493,7 +501,7 @@
     "country": "USD",
     "date": "2026-12-09T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "3.66B",
+    "forecast": "3.65B",
     "previous": "3.75M"
    },
    {
@@ -501,7 +509,7 @@
     "country": "USD",
     "date": "2026-12-09T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "0.9%",
+    "forecast": "0.8%",
     "previous": "0.9%"
    },
    {
@@ -809,14 +817,6 @@
     "previous": ""
    },
    {
-    "title": "Italian 10-y Bond Auction",
-    "country": "EUR",
-    "date": "2026-12-11T05:33:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-   },
-   {
     "title": "Building Permits m/m",
     "country": "CAD",
     "date": "2026-12-11T08:30:00-05:00",
@@ -865,7 +865,7 @@
     "previous": ""
    }
   ],
-  "fetched": "2026-12-07T17:33:26.075912+00:00"
+  "fetched": "2026-12-07T18:34:03.662653+00:00"
  },
  "jb_last": "2026-11-23T14:56:45.877963+00:00"
 }
